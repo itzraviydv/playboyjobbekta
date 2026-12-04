@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2403191527152177');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2403191527152177&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLAY BOY JOB — टेलीग्राम कम्युनिटी</title>
+
+    <!-- Google Fonts: Poppins & Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- =========================================================
+         META PIXEL CODE PLACEHOLDER (Uncomment & add your Pixel ID)
+         =========================================================
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', 'YOUR_PIXEL_ID_HERE');
+      fbq('track', 'PageView');
+    </script>
+    <noscript>
+      <img height="1" width="1" style="display:none"
+           src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID_HERE&ev=PageView&noscript=1" />
+    </noscript>
+    ========================================================= -->
+
+    <style>
+        /* Typography & Base Theme */
+        body {
+            font-family: 'Noto Sans Devanagari', 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #070B14;
+            color: #F8FAFC;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .font-en {
+            font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+        }
+
+        /* Ambient Midnight Navy + Subtle Gold & Blue Radial Glow */
+        .vip-bg {
+            background-color: #070B14;
+            background-image:
+                radial-gradient(circle at 15% 10%, rgba(250, 204, 21, 0.12) 0%, transparent 42%),
+                radial-gradient(circle at 85% 25%, rgba(37, 150, 216, 0.14) 0%, transparent 45%),
+                radial-gradient(circle at 50% 90%, rgba(250, 204, 21, 0.08) 0%, transparent 50%);
+        }
+
+        /* Glassmorphic Dark VIP Card */
+        .glass-card {
+            background: rgba(17, 24, 39, 0.82);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(250, 204, 21, 0.18);
+            box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.65),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.06);
+        }
+
+        .glass-subcard {
+            background: rgba(15, 23, 42, 0.78);
+            border: 1px solid rgba(148, 163, 184, 0.16);
+            box-shadow: 0 8px 20px -8px rgba(0, 0, 0, 0.45);
+        }
+
+        /* Gold Gradient Ring for Avatar */
+        .avatar-gold-ring {
+            background: linear-gradient(135deg, #FDE047 0%, #F59E0B 50%, #FACC15 100%);
+            padding: 3px;
+            box-shadow: 0 0 24px rgba(250, 204, 21, 0.28);
+        }
+
+        /* Primary Gold CTA Button */
+        .cta-gold {
+            background: linear-gradient(135deg, #FACC15 0%, #F59E0B 100%);
+            color: #0B1120;
+            box-shadow: 0 10px 26px -6px rgba(250, 204, 21, 0.48);
+            transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+                        box-shadow 0.2s ease,
+                        filter 0.2s ease;
+            animation: goldPulse 2.4s infinite ease-in-out;
+        }
+
+        .cta-gold:hover {
+            transform: translateY(-2px) scale(1.015);
+            filter: brightness(1.06);
+            box-shadow: 0 14px 30px -6px rgba(250, 204, 21, 0.62);
+        }
+
+        .cta-gold:active {
+            transform: scale(0.97);
+        }
+
+        /* Secondary Telegram Blue CTA Button */
+        .cta-telegram {
+            background: linear-gradient(135deg, #29A8EA 0%, #1778B8 100%);
+            color: #FFFFFF;
+            box-shadow: 0 10px 28px -6px rgba(41, 168, 234, 0.52);
+            transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+                        box-shadow 0.2s ease,
+                        filter 0.2s ease;
+            animation: bluePulse 2.4s infinite ease-in-out;
+        }
+
+        .cta-telegram:hover {
+            transform: translateY(-2px) scale(1.015);
+            filter: brightness(1.06);
+            box-shadow: 0 14px 32px -6px rgba(41, 168, 234, 0.68);
+        }
+
+        .cta-telegram:active {
+            transform: scale(0.97);
+        }
+
+        @keyframes goldPulse {
+            0%, 100% {
+                box-shadow: 0 10px 26px -6px rgba(250, 204, 21, 0.48),
+                            0 0 0 0 rgba(250, 204, 21, 0.35);
+            }
+            50% {
+                box-shadow: 0 12px 28px -6px rgba(250, 204, 21, 0.58),
+                            0 0 0 8px rgba(250, 204, 21, 0);
+            }
+        }
+
+        @keyframes bluePulse {
+            0%, 100% {
+                box-shadow: 0 10px 28px -6px rgba(41, 168, 234, 0.52),
+                            0 0 0 0 rgba(41, 168, 234, 0.38);
+            }
+            50% {
+                box-shadow: 0 12px 30px -6px rgba(41, 168, 234, 0.62),
+                            0 0 0 8px rgba(41, 168, 234, 0);
+            }
+        }
+    </style>
+</head>
+<body class="vip-bg min-h-screen w-full flex justify-center py-5 px-3 sm:py-8">
+
+    <!-- Mobile-First Centered Container (Max 430px on Desktop) -->
+    <main class="w-full max-w-[430px] flex flex-col gap-4">
+
+        <!-- =====================================================
+             1. TOP HEADER & HERO CARD
+             ===================================================== -->
+        <section class="glass-card rounded-[26px] p-5 sm:p-6 flex flex-col items-center text-center relative overflow-hidden">
+
+            <!-- Subtle Top Gold Accent Line -->
+            <div class="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-[#FACC15] to-transparent opacity-70"></div>
+
+            <!-- Top Pill Badge -->
+            <div class="inline-flex items-center gap-2 rounded-full bg-[#0F172A]/90 border border-[#29A8EA]/35 px-4 py-1.5 mb-5 shadow-sm">
+                <svg class="w-4 h-4 text-[#29A8EA] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span class="text-[12.5px] font-bold text-[#E2E8F0] tracking-wide">टेलीग्राम कम्युनिटी</span>
+            </div>
+
+            <!-- Circular Profile / Logo Slot (96px x 96px) -->
+            <div class="avatar-gold-ring w-[96px] h-[96px] rounded-full mb-4 flex items-center justify-center">
+                <div class="w-full h-full rounded-full bg-gradient-to-b from-[#1E293B] to-[#0B1120] flex items-center justify-center overflow-hidden border-2 border-[#070B14]">
+                    <!--
+                        HOSTING NOTE:
+                        Apni profile photo lagane ke liye neeche diye gaye <svg> ko hata kar
+                        ye <img> tag uncomment karein aur apni image file (e.g. profile.jpg) ka path dein:
+                        <img src="profile.jpg" alt="Play Boy Job" class="w-full h-full object-cover" />
+                    -->
+                    <svg class="w-12 h-12 text-[#FACC15]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-label="VIP Profile Badge">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Main Brand Title -->
+            <h1 class="font-en text-[28px] sm:text-[31px] font-black tracking-tight leading-none mb-3.5">
+                <span class="text-white">PLAY BOY </span><span class="text-[#FACC15]">JOB</span>
+            </h1>
+
+            <!-- Highlight Badges Side-by-Side -->
+            <div class="flex flex-wrap items-center justify-center gap-2 mb-4">
+                <span class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#FACC15] text-[#0B1120] text-[12.5px] font-extrabold shadow-sm">
+                    केवल पुरुषों के लिए
+                </span>
+                <span class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#EF4444] text-white text-[12.5px] font-bold shadow-sm">
+                    नौकरी उपलब्ध
+                </span>
+            </div>
+
+            <!-- Subtitle Copy -->
+            <p class="text-[#CBD5E1] text-[14px] sm:text-[14.5px] leading-[1.65] mb-6 max-w-[345px]">
+                Play Boy Job टेलीग्राम चैनल जॉइन करें और पुरुषों के लिए उपलब्ध लेटेस्ट जॉब अपडेट, नई वैकेंसी और महत्वपूर्ण जानकारी सबसे पहले पाएँ।
+            </p>
+
+            <!-- JOIN BUTTON #1 (Hero CTA) -->
+            <a
+                href="https://t.me/+dXWYzS580n42MjJl"
+                target="_blank"
+                rel="noopener noreferrer"
+                onclick="trackTelegramClick('hero_button')"
+                class="cta-gold w-full rounded-2xl py-3.5 px-5 inline-flex items-center justify-center gap-2.5 text-[15.5px] font-extrabold no-underline cursor-pointer"
+                aria-label="अभी टेलीग्राम चैनल जॉइन करें"
+            >
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span>अभी टेलीग्राम चैनल जॉइन करें</span>
+            </a>
+
+        </section>
+
+        <!-- =====================================================
+             2. 3-COLUMN HIGHLIGHTS GRID
+             ===================================================== -->
+        <section class="grid grid-cols-3 gap-2.5" aria-label="Channel Highlights">
+            <!-- Card 1 -->
+            <div class="glass-subcard rounded-2xl p-3 flex flex-col items-center text-center gap-2">
+                <div class="w-10 h-10 rounded-xl bg-[#FACC15]/12 border border-[#FACC15]/25 flex items-center justify-center text-[#FACC15]">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                    </svg>
+                </div>
+                <span class="text-[12px] font-semibold text-[#F1F5F9] leading-snug">नई नौकरी अपडेट</span>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="glass-subcard rounded-2xl p-3 flex flex-col items-center text-center gap-2">
+                <div class="w-10 h-10 rounded-xl bg-[#22C55E]/12 border border-[#22C55E]/25 flex items-center justify-center text-[#4ADE80]">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                        <polyline points="17 6 23 6 23 12"></polyline>
+                    </svg>
+                </div>
+                <span class="text-[12px] font-semibold text-[#F1F5F9] leading-snug">बेहतर कमाई के अवसर</span>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="glass-subcard rounded-2xl p-3 flex flex-col items-center text-center gap-2">
+                <div class="w-10 h-10 rounded-xl bg-[#29A8EA]/12 border border-[#29A8EA]/25 flex items-center justify-center text-[#38BDF8]">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                        <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                    </svg>
+                </div>
+                <span class="text-[12px] font-semibold text-[#F1F5F9] leading-snug">तुरंत नोटिफिकेशन</span>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             3. IMPORTANT NOTICE / MEETING GUIDELINES CARD
+             ===================================================== -->
+        <section class="glass-card rounded-[26px] p-5 flex flex-col gap-4 border border-[#EF4444]/30">
+
+            <!-- Alert Pill Header -->
+            <div class="flex flex-col items-center text-center gap-2.5">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-[#EF4444] to-[#DC2626] px-4 py-1 text-[13px] font-bold text-white shadow-md shadow-red-900/40">
+                    <span aria-hidden="true">📢</span>
+                    <span>जरूरी सूचना</span>
+                </span>
+                <h2 class="text-[17.5px] sm:text-[18.5px] font-extrabold text-[#FACC15] leading-snug">
+                    जिनकी मीटिंग पेंडिंग है, वो आज अपना समय निकालकर मीटिंग करें
+                </h2>
+            </div>
+
+            <!-- Structured Guidelines List -->
+            <ul class="flex flex-col gap-2.5 text-[13.5px] text-[#E2E8F0] leading-relaxed">
+                <!-- Item 1 -->
+                <li class="flex items-start gap-3 rounded-xl bg-[#0B1120]/75 border border-slate-700/50 p-3">
+                    <span class="w-8 h-8 rounded-lg bg-[#FACC15]/15 border border-[#FACC15]/30 flex items-center justify-center text-[15px] shrink-0" aria-hidden="true">⏰</span>
+                    <span class="pt-0.5">मीटिंग टाइम <strong class="text-[#FACC15]">शाम 6:00 बजे</strong> के बाद का रहेगा</span>
+                </li>
+
+                <!-- Item 2 -->
+                <li class="flex items-start gap-3 rounded-xl bg-[#0B1120]/75 border border-slate-700/50 p-3">
+                    <span class="w-8 h-8 rounded-lg bg-[#FB923C]/15 border border-[#FB923C]/30 flex items-center justify-center text-[15px] shrink-0" aria-hidden="true">📍</span>
+                    <span class="pt-0.5">होटल की लोकेशन और क्लाइंट का फोटो आपको व्हाट्सएप किया जाएगा, निर्धारित समय पर होटल पहुंचें</span>
+                </li>
+
+                <!-- Item 3 -->
+                <li class="flex items-start gap-3 rounded-xl bg-[#0B1120]/75 border border-slate-700/50 p-3">
+                    <span class="w-8 h-8 rounded-lg bg-[#38BDF8]/15 border border-[#38BDF8]/30 flex items-center justify-center text-[15px] shrink-0" aria-hidden="true">🪪</span>
+                    <span class="pt-0.5">होटल से वेरिफिकेशन कार्ड लेना न भूलें</span>
+                </li>
+
+                <!-- Item 4 -->
+                <li class="flex items-start gap-3 rounded-xl bg-[#0B1120]/75 border border-[#EF4444]/30 p-3">
+                    <span class="w-8 h-8 rounded-lg bg-[#EF4444]/15 border border-[#EF4444]/35 flex items-center justify-center text-[14px] shrink-0" aria-hidden="true">❌</span>
+                    <span class="pt-0.5 text-[#FCA5A5] font-medium">बिना वेरिफिकेशन कार्ड एंट्री नहीं मिलेगी</span>
+                </li>
+
+                <!-- Item 5 -->
+                <li class="flex items-start gap-3 rounded-xl bg-[#0B1120]/75 border border-[#22C55E]/25 p-3">
+                    <span class="w-8 h-8 rounded-lg bg-[#22C55E]/15 border border-[#22C55E]/35 flex items-center justify-center text-[14px] shrink-0" aria-hidden="true">✅</span>
+                    <span class="pt-0.5 text-[#BBF7D0]">वेरिफिकेशन कार्ड पहली मीटिंग में बनता है</span>
+                </li>
+            </ul>
+
+            <!-- Highlighted Footer Strip Inside Card -->
+            <div class="rounded-xl bg-gradient-to-r from-[#FACC15]/15 via-[#F59E0B]/15 to-[#FACC15]/15 border border-[#FACC15]/35 px-4 py-3 text-center">
+                <p class="text-[13px] font-bold text-[#FEF08A] leading-snug">
+                    सभी सदस्यों से अनुरोध है कि समय पर पहुंचकर अपनी मीटिंग पूर्ण करें।
+                </p>
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             4. BOTTOM CONVERSION SECTION & JOIN BUTTON #2
+             ===================================================== -->
+        <section class="glass-card rounded-[26px] p-5 flex flex-col items-center text-center gap-3.5">
+            <p class="text-[14px] font-semibold text-[#E2E8F0]">
+                लेटेस्ट अपडेट और जानकारी के लिए अभी जुड़ें
+            </p>
+
+            <!-- JOIN BUTTON #2 (Bottom CTA) -->
+            <a
+                href="https://t.me/+dXWYzS580n42MjJl"
+                target="_blank"
+                rel="noopener noreferrer"
+                onclick="trackTelegramClick('bottom_button')"
+                class="cta-telegram w-full rounded-2xl py-3.5 px-5 inline-flex items-center justify-center gap-2.5 text-[15.5px] font-bold no-underline cursor-pointer"
+                aria-label="टेलीग्राम चैनल जॉइन करें"
+            >
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span>टेलीग्राम चैनल जॉइन करें</span>
+            </a>
+
+            <p class="text-[12px] text-[#94A3B8]">
+                फ्री जॉइनिंग • तुरंत नोटिफिकेशन पाएं
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Click Event Tracking Hook for Meta Pixel / Analytics -->
+    <script>
+        function trackTelegramClick(buttonLocation) {
+            try {
+                // Fire Meta Pixel Lead/Subscribe event if pixel is active
+                if (typeof fbq === 'function') {
+                    fbq('track', 'Lead', { content_name: 'Telegram Join', source: buttonLocation });
+                }
+            } catch (e) {
+                // Fail silently so redirect is never blocked
+            }
+        }
+    </script>
+
+</body>
+</html>
